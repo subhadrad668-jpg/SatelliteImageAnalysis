@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Satellite Image Analyzer
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+
+        <!-- Header -->
+
+        <header>
+
+            <div class="icon">
+                🛰️
+            </div>
+
+            <h1>
+                Satellite Image Analyzer
+            </h1>
+
+            <p>
+                AI-powered land-cover classification
+                using a Convolutional Neural Network
+            </p>
+
+        </header>
+
+
+
+        <!-- Upload section -->
+
+        <section class="upload-section">
+
+            <div class="upload-box">
+
+                <div class="upload-icon">
+                    📁
+                </div>
+
+                <h2>
+                    Upload a satellite image
+                </h2>
+
+                <p>
+                    JPG, JPEG or PNG
+                </p>
+
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/*"
+                >
+
+
+                <label
+                    for="imageInput"
+                    class="choose-button"
+                >
+                    Choose Image
+                </label>
+
+            </div>
+
+
+            <!-- Preview -->
+
+            <div
+                id="previewContainer"
+                class="preview-container"
+            >
+
+                <h3>
+                    Image Preview
+                </h3>
+
+                <img
+                    id="preview"
+                    alt="Uploaded satellite image"
+                >
+
+            </div>
+
+
+            <!-- Analyze -->
+
+            <button
+                id="analyzeButton"
+                class="analyze-button"
+            >
+                Analyze Image
+            </button>
+
+
+            <!-- Loading -->
+
+            <div
+                id="loading"
+                class="loading"
+            >
+
+                <div class="spinner"></div>
+
+                <p>
+                    Analyzing satellite image...
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Results -->
+
+        <section
+            id="result"
+            class="results"
+        >
+
+
+            <!-- Main prediction -->
+
+            <div class="main-result">
+
+                <p class="result-label">
+                    PREDICTED LAND COVER
+                </p>
+
+                <h2 id="prediction">
+                    -
+                </h2>
+
+                <p>
+                    Confidence:
+                    <strong id="confidence">
+                        -
+                    </strong>
+                </p>
+
+            </div>
+
+
+
+            <!-- Top 3 -->
+
+            <div class="result-card">
+
+                <h3>
+                    🏆 Top 3 Predictions
+                </h3>
+
+                <div id="topPredictions">
+                </div>
+
+            </div>
+
+
+
+            <!-- All probabilities -->
+
+            <div class="result-card">
+
+                <h3>
+                    📊 Class Probabilities
+                </h3>
+
+                <div id="probabilities">
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+                EuroSAT • TensorFlow • Flask
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
