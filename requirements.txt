@@ -1,5 +1,6 @@
+Flask
+gunicorn
 tensorflow>=2.15
-flask
 opencv-python
 numpy
 matplotlib
