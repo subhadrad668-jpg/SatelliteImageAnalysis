@@ -6,6 +6,26 @@ The project also includes a Flask-based web application where users can upload a
 
 ---
 
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+**[Open Satellite Image Classifier](https://satellite-image-analysis-9hggyy5pp-sd-43cc.vercel.app/)**
+
+### 🧪 Try the Demo
+
+The model is trained on the EuroSAT dataset and supports 10 land-cover classes.
+
+For quick testing, sample EuroSAT images are provided in the [`sample_images`](./sample_images) folder. Download any of the images and upload it to the live demo.
+
+Sample categories:
+- AnnualCrop
+- Forest
+- Highway
+- Residential
+- River
+
+
 ## 📌 Project Overview
 
 Satellite imagery contains valuable information about the Earth's surface, including forests, agricultural areas, rivers, residential regions, highways, and industrial areas.
@@ -295,7 +315,6 @@ Possible future improvements include:
 - Experimenting with additional pretrained architectures such as EfficientNet.
 - Hyperparameter optimization.
 - More extensive data augmentation.
-- Deploying the application to a cloud platform.
 - Adding batch prediction for multiple satellite images.
 - Adding interactive visualization of prediction probabilities.
 
